@@ -1,0 +1,17 @@
+EXPORTS
+    get_test_clock
+    timeGetTime
+    timeGetDevCaps
+    timeBeginPeriod
+    timeEndPeriod
+    timeSetEvent
+    timeKillEvent
+    midiOutGetDevCapsA
+    midiOutOpen
+    midiOutShortMsg
+    midiOutLongMsg
+    midiOutPrepareHeader
+    midiOutUnprepareHeader
+    midiOutCachePatches
+    midiOutCacheDrumPatches
+    midiOutClose
